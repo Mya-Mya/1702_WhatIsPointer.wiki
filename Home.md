@@ -1,1 +1,3 @@
-Welcome to the 1702_WhatIsPointer wiki!
+## 用語ミスについて
+* Source.cpp内の「ハンドル」→「アドレス」
+* 同ファイル内の「ハンドル型」→「ポインタ型」
